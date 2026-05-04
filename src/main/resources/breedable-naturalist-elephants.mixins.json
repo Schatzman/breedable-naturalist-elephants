@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "net.danielsmiller.breedablenaturalistelephants.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"AnimalSpawnChildFromBreedingMixin",
+		"AnimalMelonFoodMixin",
+		"ElephantMixin",
+		"MobGoalSelectorAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
