@@ -2,6 +2,7 @@ package net.danielsmiller.breedablenaturalistelephants.mixin;
 
 import com.starfish_studios.naturalist.common.entity.Elephant;
 import net.minecraft.world.entity.Mob;
+import net.minecraft.world.entity.ai.goal.BreedGoal;
 import net.minecraft.world.entity.ai.goal.TemptGoal;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -19,6 +20,7 @@ public abstract class ElephantMixin {
 	private void breedableNaturalist$addMelonTempt(CallbackInfo ci) {
 		Elephant self = (Elephant) (Object) this;
 		Mob mob = self;
+		((MobGoalSelectorAccessor) mob).breedable_naturalist$goalSelector().addGoal(5, new BreedGoal(self, 1.0D));
 		((MobGoalSelectorAccessor) mob).breedable_naturalist$goalSelector().addGoal(6,
 				new TemptGoal(self, 1.1D, Ingredient.of(Items.MELON), false));
 	}
