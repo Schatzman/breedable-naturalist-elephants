@@ -28,6 +28,8 @@ dependencies {
 
 	modImplementation "maven.modrinth:naturalist:dMGBsRgz"
 	modImplementation "maven.modrinth:geckolib:Lj5ypG1U"
+	// GeckoLib expects MCLib on classpath; Modrinth JAR can omit it for Loom runClient (fixes font/tofu if JsonUtil fails to init).
+	modImplementation "com.eliotlash.mclib:mclib:20"
 
 	// Naturalist runtime (matches naturalist 4.x / 1.20.1-Arch stack; required for dev client)
 	modImplementation "maven.modrinth:midnightlib:YXz8kIQl"

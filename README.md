@@ -34,3 +34,7 @@ Use branch `1.20.1-Arch` when present.
 - Bred and spawn-group elephant calves start at **-72000** age ticks (3× vanilla calf duration).
 - Killing an **adult** Naturalist elephant adds **3–8 bone blocks** and **5–10 leather** on top of Naturalist’s normal elephant drops.
 
+
+## Troubleshooting (dev client)
+
+- **All menu text shows as empty squares (“tofu”):** often follows a resource-load error. Ensure **MCLib** is on the classpath with GeckoLib (this project adds `com.eliotlash.mclib:mclib:20`). Then run `./gradlew --stop` and `./gradlew runClient` again.
