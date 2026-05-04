@@ -29,8 +29,13 @@ public final class BreedableNaturalistElephants implements ModInitializer {
 			var random = animal.getRandom();
 			int boneBlocks = 3 + random.nextInt(6);
 			int leather = 5 + random.nextInt(6);
+			int bushmeatCount = 8 + random.nextInt(8);
+			var bushmeat = BuiltInRegistries.ITEM.get(new ResourceLocation("naturalist", "bushmeat"));
 			animal.spawnAtLocation(new ItemStack(Items.BONE_BLOCK, boneBlocks));
 			animal.spawnAtLocation(new ItemStack(Items.LEATHER, leather));
+			if (bushmeat != Items.AIR) {
+				animal.spawnAtLocation(new ItemStack(bushmeat, bushmeatCount));
+			}
 		});
 	}
 }

@@ -32,7 +32,7 @@ Use branch `1.20.1-Arch` when present.
 
 - Elephants treat **whole melon blocks** (`minecraft:melon`) as food / temptation (same general flow as cows + wheat).
 - Bred and spawn-group elephant calves start at **-72000** age ticks (3× vanilla calf duration).
-- Killing an **adult** Naturalist elephant adds **3–8 bone blocks** and **5–10 leather** on top of Naturalist’s normal elephant drops.
+- Killing an **adult** Naturalist elephant adds **3–8 bone blocks**, **5–10 leather**, and **8–15 Naturalist bushmeat** on top of Naturalist’s normal elephant drops.
 
 
 ## Troubleshooting (dev client)
